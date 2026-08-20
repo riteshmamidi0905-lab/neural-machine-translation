@@ -1,3 +1,5 @@
+> **▶ [Live demo](https://riteshmamidi0905-lab.github.io/demos/neural-machine-translation.html)** — the interactive results dashboard (training loss, BLEU comparison, attention heatmap, sample translations) this project generates.
+
 # Neural Machine Translation — EN→FR (`nmt`)
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
